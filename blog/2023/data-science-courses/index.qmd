@@ -1,0 +1,78 @@
+---
+title: "Courses and Certifications to make the jump to a career in Data Science in 2023"
+description: "Resources for aspiring data scientists, and for anyone coming from outside data or software who wants to make the career change."
+date: 2023-03-01
+categories: [data, career, education]
+image: images/banner.png
+draft: true
+---
+
+::: {.callout-note}
+First published on [Medium](https://medium.com/@thusfrancisco/courses-and-certifications-to-jumpstart-a-career-in-data-science-in-2023-df840c5ab3a9) in 2023.
+:::
+
+![“Data scientists” by an AI image generator (2023).](images/banner.png)
+
+Hi there! This is a quick, straightforward article that aims to provide some **resources for aspiring data scientists who are looking to attain certification for their newly acquired skills,** or **those who do not come from a data or software background, but are looking to make the career change**.
+
+**I assembled this list after a friend from a completely unrelated field asked me for advice**. **She wanted to make the transition to a career in Data Science.** Since then, I’ve run into more people who were in the exact same situation, and **who found the list just as useful**. You see, I come from a background in Mechanical Engineering myself, so I know what it is like to get started in data. So I took it upon myself to put this article together for better clarity and reach.
+
+I will be splitting the article into two different sections: courses with formal evaluation and certification, and courses that just offer a certificate (which typically is paid).
+
+## Courses with Certified Evaluation
+
+Courses with certified evaluation have the significant advantage of having an organisation behind them responsible for accreditation. This naturally gives the certificate a lot more weight, and thus is more likely to be recognised by employers.
+
+I consider to exist two kinds of organisations doing this kind of accreditation:
+
+* Institutions with a philanthropic motivation, such as the [**Python Institute**](https://pythoninstitute.org/). These tend to offer an excellent combination of educational value and credentials.
+
+* Tech corporations such as Microsoft, Amazon, Google, IBM, etc, which offer certificates that are specialised in their product and service offering. Each of these companies owns a [cloud computing](https://en.wikipedia.org/wiki/Cloud_computing) business, and thus is interested in facilitating the mobility of human resources specialised in their specific cloud offering, as a way to reinforce their ecosystem. For this reason, I tend to be a bit distrustful of the depth of their educational offerings. Across the board, the two most common cloud technologies being used by enterprises are [**Microsoft’s Azure**](https://azure.microsoft.com/en-us/free/) and [**Amazon’s AWS**](https://aws.amazon.com/) (Amazon Web Services), and to their credit, they do represent a large portion of the data science market.
+
+### Python Institute’s Python Essentials
+
+If you are a complete beginner and have minimal Python experience, the Python Institute’s [**Python Essentials**](https://pythoninstitute.org/python-essentials-1) course is a great way to be introduced to the language. Having completed the course, you will be qualified to take the internationally recognised [**PCEP test**](https://pythoninstitute.org/pcep), which is **priced at around 60 USD**.
+
+### Python Institute’s Data Analysis Essentials
+
+The Python Institute also offers a [**Data Analysis Essentials**](https://pythoninstitute.org/python-for-data-analysis-essentials) course, which will prepare you for the [**PCAD test**](https://pythoninstitute.org/pcad), **priced at around 300 USD**, which is very complete and an excellent way to get you certified ability for most junior-level Data Analytics and Science roles.
+
+### Microsoft Certified: Azure Data Fundamentals
+
+Microsoft certifications are among the most valuable certifications for aspiring data analysts and scientists for the simple reason that Azure is a common choice for enterprises (facilitated by the Microsoft ecosystem), and HR scouts hiring for such projects frequently filter candidates by keywords such as, as you might imagine, “Azure”. Scouts are frequently not as tech-savvy as developers, so fewer things can help a candidate be selected more than a level of ability certified by Microsoft themselves.
+
+Microsoft’s introductory course for data practitioners is the [**Azure Data Fundamentals**](https://learn.microsoft.com/en-us/certifications/azure-data-fundamentals). The certification exam is [**Exam DP-900**](https://learn.microsoft.com/en-us/certifications/exams/dp-900/), which is **priced at around 99 USD**, and is a great way to jumpstart a career in analytics in the Azure cloud.
+
+### AWS Certified Cloud Practitioner
+
+Everything I said for Microsoft certifications applies to Amazon’s. However, AWS certification only starts targeting data practitioners at more advanced levels, that is, the introductory level certificates are aimed at software engineers in general.
+
+The first certificate in AWS is the [**AWS Certified Cloud Practitioner**](https://aws.amazon.com/certification/certified-cloud-practitioner/), which can be obtained through an exam that is **priced at around 100 USD**.
+
+To get more specific credentials for data analysis and science, you will have to delve into the Specialty level certifications, such as the [**AWS Certified Machine Learning — Specialty**](https://aws.amazon.com/certification/certified-machine-learning-specialty/), and the [**AWS Certified Data Analytics — Specialty**](https://aws.amazon.com/certification/certified-data-analytics-specialty/) certificates, both requiring exams **priced at around 300 USD** each.
+
+Amazon does provide free uncertified courses, however, such as the course in [**Data Analytics Fundamentals**](https://explore.skillbuilder.aws/learn/course/external/view/elearning/44/data-analytics-fundamentals).
+
+## Courses without Certified Evaluation
+
+For those looking to start a career in data, I do not recommend any other exam-based online certifications, because they’re less likely to be recognised by employers.
+
+Next on the list, are **paid online courses with a certificate included** (e.g. [Coursera](http://www.coursera.com/), [Udemy](http://www.udemy.com/), [Datacamp](http://www.datacamp.com/)).
+
+The price of these courses is significantly lower than the ones found on the first half of this list. Coursera offers some courses for completely free, but the best are likely to be paid. As for the others, they go through frequent sales, so you could grab one for as cheap as a fifth of the original price.
+
+These are overall great courses, well-known and positively rated within the data analytics and science community:
+
+* Anything [**datacamp**](http://www.datacamp.com/)**.** Their business is literally courses for data practitioners, so it’ll be hard to find a more comprehensive offer than theirs ✨
+
+* [**IBM Data Science Python & SQL**](https://www.coursera.org/professional-certificates/ibm-data-science)**:** Yes, IBM is one of the cloud providers I mentioned earlier. They are not the only ones to offer this kind of course (e.g. check Microsoft’s [**DP-900 Exam Prep on Coursera**](https://www.coursera.org/specializations/microsoft-azure-dp-900-data-fundamentals)), but from what I’ve heard, the educational value on this one is a market beater 🔥
+
+* [**Andrew Ng’s (& Stanford’s) course on Machine Learning:**](https://www.coursera.org/specializations/machine-learning-introduction) If you have a background heavier on mathematics and prefer a more theoretical approach, this is one of the most common starting points for a career in Machine Learning and AI 💥
+
+* [**Machine Learning A-Z™: Python & R in Data Science [2023]**](https://www.udemy.com/course/machinelearning/)**:** A classic on Udemy. I highly recommend waiting for a sale (frequent and large!) 💯
+
+From a data practitioner to you, **welcome! 🥳** You’ve just tipped your tippy toes into the fascinating world of data.
+
+If you happen to share an unlikely quartet of interests in software, AI, finance, and musical theatre, be sure to [follow me](https://medium.com/@thusfrancisco) on Medium, or if you just want to reach out to me, you can find me on [Instagram](http://www.instagram.com/thusfrancisco) and [Twitter](http://www.twitter.com/thusfrancisco).
+
+I wish you the best of luck on your journey! ✨✨✨
